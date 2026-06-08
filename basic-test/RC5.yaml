@@ -1,0 +1,19 @@
+blocks:
+  - blockName: basic-test
+    aus:
+      - auName: Test one
+        dirPath: basic-test/test-one
+        slides:
+          - slideTitle: Most Basic
+            type: markdown
+            filepath: basic-test/test-one/most-basic.md
+            content: ""
+        teamSSOEnabled: false
+        ksats: []
+    blockDescription: ""
+gitBranch: main
+buildTime: 2026-06-08T12:56:25.584Z
+courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
+courseTitle: Basic test
+courseDescription: A basic test for NVDA testing
+rc5Version: 0.16.0
