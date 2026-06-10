@@ -32,15 +32,15 @@ blocks:
             type: markdown
             filepath: basic-test/test-one/stepper.md
             content: ""
-          - slideTitle: Slide 8
+          - slideTitle: Table
             type: markdown
-            filepath: basic-test/test-one/slide-8.md
+            filepath: basic-test/test-one/table.md
             content: ""
         teamSSOEnabled: false
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-10T14:37:17.085Z
+buildTime: 2026-06-10T14:38:08.173Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
