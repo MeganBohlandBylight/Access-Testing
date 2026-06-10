@@ -1,9 +1,9 @@
 # Admonitions.
 
-:::abstract{title="Abstract" collapse="closed"}
+:::abstract{collapse="closed" title="Abstract&#xA;"}
 The Abstract inside
 :::
 
-:::bug{title="Bug" collapse="closed"}
+:::bug{collapse="closed" title="Bug&#xA;"}
 A message about a bug
 :::
