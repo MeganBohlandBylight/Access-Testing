@@ -24,11 +24,15 @@ blocks:
             type: markdown
             filepath: basic-test/test-one/quotes.md
             content: ""
+          - slideTitle: Statements
+            type: markdown
+            filepath: basic-test/test-one/statements.md
+            content: ""
         teamSSOEnabled: false
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-10T14:12:54.354Z
+buildTime: 2026-06-10T14:29:19.066Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
