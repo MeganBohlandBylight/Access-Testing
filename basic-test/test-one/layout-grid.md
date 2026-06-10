@@ -1,6 +1,6 @@
 # Layout Grid
 
-::::gridContainer{style="margin: 4px;"}
+::::gridContainer{style="margin: 4px;" backgroundColor="#99195f"}
 :::grid
 Grid numero uno content&#x20;
 :::
