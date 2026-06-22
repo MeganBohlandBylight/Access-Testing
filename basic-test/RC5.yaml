@@ -8,6 +8,10 @@ blocks:
             type: markdown
             filepath: basic-test/test-one/most-basic.md
             content: ""
+          - slideTitle: Headers
+            type: markdown
+            filepath: basic-test/test-one/headers.md
+            content: ""
           - slideTitle: Admonitions
             type: markdown
             filepath: basic-test/test-one/admonitions.md
@@ -52,7 +56,7 @@ blocks:
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-16T15:43:04.956Z
+buildTime: 2026-06-22T20:45:36.482Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing

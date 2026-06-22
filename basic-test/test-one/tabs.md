@@ -1,15 +1,15 @@
 # Tabs
 
-::::tabs{style="margin: 4px;" backgroundColor="#004d7f"}
-:::tabContent{title="Tab 1 Title"}
-Tab 1 Content Goes Here				&#x9;
+::::tabs{backgroundColor="#004d7f"}
+:::tabContent{title="Goldfish"}
+Goldfish are cute swimming pets.
 :::
 
-:::tabContent{title="Tab 2 Title"}
-Tab 2 Content Goes Here
+:::tabContent{title="Dogs"}
+Dogs are adorable companions!
 :::
 
-:::tabContent{title="Tab 3 Title"}
-Tab 3 Content Goes Here
+:::tabContent{title="Cats"}
+Cats are great but love to cause mischief.&#x20;
 :::
 ::::

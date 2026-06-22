@@ -1,15 +1,15 @@
 # Accordion test
 
-::::accordion{style="margin: 4px;"}
-:::accordionContent{title="Accordion 1 Title"}
-Accordion 1 Content Goes Here
+::::accordion
+:::accordionContent{title="Top accordion title"}
+Hello, this is the content in the top.
 :::
 
-:::accordionContent{title="Accordion 2 Title"}
-Accordion 2 Content Goes Here
+:::accordionContent{title="Middle accordion title"}
+Hi, this is the content in the middle.
 :::
 
-:::accordionContent{title="Accordion 3 Title"}
-Accordion 3 Content Goes Here
+:::accordionContent{title="Bottom accordion title"}
+Hola, this is the content for the bottom.
 :::
 ::::
