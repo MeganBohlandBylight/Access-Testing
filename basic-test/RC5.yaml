@@ -1,63 +1,80 @@
 blocks:
   - blockName: basic-test
     aus:
-      - auName: Test one
-        dirPath: basic-test/test-one
+      - auName: Admonitions and Layout
+        dirPath: basic-test/admonitions-and-layout
         slides:
           - slideTitle: Most Basic
             type: markdown
-            filepath: basic-test/test-one/most-basic.md
+            filepath: basic-test/admonitions-and-layout/most-basic.md
             content: ""
           - slideTitle: Headers
             type: markdown
-            filepath: basic-test/test-one/headers.md
+            filepath: basic-test/admonitions-and-layout/headers.md
             content: ""
           - slideTitle: Admonitions
             type: markdown
-            filepath: basic-test/test-one/admonitions.md
+            filepath: basic-test/admonitions-and-layout/admonitions.md
             content: ""
           - slideTitle: Accordion
             type: markdown
-            filepath: basic-test/test-one/accordion.md
+            filepath: basic-test/admonitions-and-layout/accordion.md
             content: ""
           - slideTitle: Layout Grid
             type: markdown
-            filepath: basic-test/test-one/layout-grid.md
+            filepath: basic-test/admonitions-and-layout/layout-grid.md
             content: ""
           - slideTitle: Quotes
             type: markdown
-            filepath: basic-test/test-one/quotes.md
+            filepath: basic-test/admonitions-and-layout/quotes.md
             content: ""
           - slideTitle: Statements
             type: markdown
-            filepath: basic-test/test-one/statements.md
+            filepath: basic-test/admonitions-and-layout/statements.md
             content: ""
           - slideTitle: Stepper
             type: markdown
-            filepath: basic-test/test-one/stepper.md
+            filepath: basic-test/admonitions-and-layout/stepper.md
             content: ""
           - slideTitle: Table
             type: markdown
-            filepath: basic-test/test-one/table.md
+            filepath: basic-test/admonitions-and-layout/table.md
             content: ""
           - slideTitle: Tabs
             type: markdown
-            filepath: basic-test/test-one/tabs.md
+            filepath: basic-test/admonitions-and-layout/tabs.md
             content: ""
           - slideTitle: Thematic break
             type: markdown
-            filepath: basic-test/test-one/thematic-break.md
+            filepath: basic-test/admonitions-and-layout/thematic-break.md
             content: ""
           - slideTitle: Image test
             type: markdown
-            filepath: basic-test/test-one/image-test.md
+            filepath: basic-test/admonitions-and-layout/image-test.md
             content: ""
+        teamSSOEnabled: false
+        ksats: []
+      - auName: Media
+        dirPath: basic-test/media
+        slides:
+          - slideTitle: Audio
+            filepath: basic-test/media/audio.md
+            content: ""
+          - slideTitle: Slide 2
+            filepath: basic-test/media/slide-2.md
+            content: ""
+        lessonTheme:
+          blockPadding: none
+          contentWidth: none
+          defaultAlignment: left
+          defaultActivityAlignment: center
         teamSSOEnabled: false
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-22T20:45:36.482Z
+buildTime: 2026-06-24T15:53:18.933Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
 rc5Version: 0.16.0
+remoteGitUrl: https://github.com/MeganBohlandBylight/Access-Testing.git
