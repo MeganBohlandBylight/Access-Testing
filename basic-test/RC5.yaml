@@ -63,8 +63,11 @@ blocks:
           - slideTitle: Code block
             filepath: basic-test/media/code-block.md
             content: ""
-          - slideTitle: File
-            filepath: basic-test/media/file.md
+          - slideTitle: File test
+            filepath: basic-test/media/file-test.md
+            content: ""
+          - slideTitle: Image test from media block
+            filepath: basic-test/media/image-test-from-media-block.md
             content: ""
         lessonTheme:
           blockPadding: none
@@ -75,7 +78,7 @@ blocks:
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-25T14:18:04.208Z
+buildTime: 2026-06-25T17:20:13.861Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
