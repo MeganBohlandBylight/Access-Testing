@@ -1,7 +1,5 @@
 # Code block
 
-
-
 ```js
 if ($dogcute = "yes"){
     $petdog = true;
