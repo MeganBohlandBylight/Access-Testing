@@ -72,6 +72,9 @@ blocks:
           - slideTitle: Video test from block library
             filepath: basic-test/media/video-test-from-block-library.md
             content: ""
+          - slideTitle: Youtube
+            filepath: basic-test/media/youtube.md
+            content: ""
         lessonTheme:
           blockPadding: none
           contentWidth: none
@@ -81,7 +84,7 @@ blocks:
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-26T14:07:57.444Z
+buildTime: 2026-06-26T18:13:19.926Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
