@@ -19,8 +19,6 @@
 
 <span style="color: #99195f;">And this is text that is a color.</span>
 
-
-
 :fx[<span style="color: #99195f;">This is second underline</span>]{type="underline" color="#000000"}
 
 <span style="color: #99195f;">And this is something directly below it</span>
