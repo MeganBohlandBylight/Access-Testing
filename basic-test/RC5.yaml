@@ -88,11 +88,11 @@ blocks:
       - auName: Text and checks
         dirPath: basic-test/text-and-checks
         slides:
-          - slideTitle: Slide 1
-            filepath: basic-test/text-and-checks/slide-1.md
+          - slideTitle: Different texts
+            filepath: basic-test/text-and-checks/different-texts.md
             content: ""
-          - slideTitle: Slide 2
-            filepath: basic-test/text-and-checks/slide-2.md
+          - slideTitle: Text effects
+            filepath: basic-test/text-and-checks/text-effects.md
             content: ""
         lessonTheme:
           blockPadding: none
@@ -103,7 +103,7 @@ blocks:
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-29T14:47:53.787Z
+buildTime: 2026-06-29T15:46:29.535Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
