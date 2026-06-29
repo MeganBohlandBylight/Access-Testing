@@ -60,6 +60,9 @@ blocks:
           - slideTitle: Audio
             filepath: basic-test/media/audio.md
             content: ""
+          - slideTitle: Slide 2
+            filepath: basic-test/media/slide-2.md
+            content: ""
           - slideTitle: Code block
             filepath: basic-test/media/code-block.md
             content: ""
@@ -82,9 +85,25 @@ blocks:
           defaultActivityAlignment: center
         teamSSOEnabled: false
         ksats: []
+      - auName: Text and checks
+        dirPath: basic-test/text-and-checks
+        slides:
+          - slideTitle: Slide 1
+            filepath: basic-test/text-and-checks/slide-1.md
+            content: ""
+          - slideTitle: Slide 2
+            filepath: basic-test/text-and-checks/slide-2.md
+            content: ""
+        lessonTheme:
+          blockPadding: none
+          contentWidth: none
+          defaultAlignment: left
+          defaultActivityAlignment: center
+        teamSSOEnabled: false
+        ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-06-26T18:13:19.926Z
+buildTime: 2026-06-29T14:47:53.787Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
