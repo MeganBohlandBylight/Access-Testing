@@ -94,8 +94,11 @@ blocks:
           - slideTitle: Text effects
             filepath: basic-test/text-and-checks/text-effects.md
             content: ""
-          - slideTitle: Slide 3
-            filepath: basic-test/text-and-checks/slide-3.md
+          - slideTitle: Lists
+            filepath: basic-test/text-and-checks/lists.md
+            content: ""
+          - slideTitle: Hyperlink
+            filepath: basic-test/text-and-checks/hyperlink.md
             content: ""
         lessonTheme:
           blockPadding: none
@@ -106,7 +109,7 @@ blocks:
         ksats: []
     blockDescription: ""
 gitBranch: main
-buildTime: 2026-07-20T20:19:55.979Z
+buildTime: 2026-07-20T20:33:20.411Z
 courseId: https://basictest/712e011c-02c0-4890-aa2c-2a783ed05b90
 courseTitle: Basic test
 courseDescription: A basic test for NVDA testing
